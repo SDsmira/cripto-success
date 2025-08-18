@@ -1,0 +1,23 @@
+{
+  "name": "js-auto",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "api": "npx playwright test --grep @API",
+    "test": "npx playwright test",
+    "testui": "npx playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.0.13",
+    "allure-playwright": "^3.3.2"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
